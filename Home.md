@@ -14,5 +14,3 @@ Chris Yan - Added functionality to display hint on screen using Toast and abilit
 Chris and Chris refactored code
 
 Next due:
-Stylizing the UI
-Create Instrumentation testing
