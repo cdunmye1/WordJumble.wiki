@@ -13,15 +13,25 @@ Chris Yan - Added functionality to display hint on screen using Toast and abilit
 
 Chris and Chris refactored code
 
-Next due:
-Chris D:
-- Update 5 and 6 Letter Buttons
-- Rename play again to new game
-- Validate Play again button works
-- Validate 6 letter button click shows a 6 letter word on screen
-- Validate 5 letter button click shows a 5 letter word on screen
+Log 3/30/2016
+Chris Dunmyer - Worked 2 hours on getting the 5 and 6 letter radio buttons to work, added tests to validate.
 
+Chris and Chris had a meeting for 1 hour to discuss next steps.
+
+Next due:
 Chris Yan:
-- Style UI (Include reverse landscape)
-- (test) Validate Enter button shows both correct and incorrect
-- (test) Validate Hint shows what we expect for one click and up to the max
+- Make sure it works in landscape (3.7 / 5/  tablet)
+- Validate all requirements are made (both from email and project description)
+- Test reading the file
+- Test more cases for getHint
+
+Chris Dunmyer:
+State:
+- Save scrambled word
+- save hints
+- save guess (edit text)
+- radio button
+- set to what they have it
+- 5/6 radio button
+- New Game
+
