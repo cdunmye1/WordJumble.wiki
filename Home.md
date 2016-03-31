@@ -16,6 +16,8 @@ Chris and Chris refactored code
 Log 3/30/2016
 Chris Dunmyer - Worked 2 hours on getting the 5 and 6 letter radio buttons to work, added tests to validate.
 
+Chris Yan - Changed formatting of portrait view. Added JUnit testing for the word displayed when the Hint button is displayed. Added JUnit tests to verify if the correct text is displayed when the user enter the correct and incorrect word.
+
 Chris and Chris had a meeting for 1 hour to discuss next steps.
 
 Next due:
