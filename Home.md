@@ -20,6 +20,8 @@ Chris Yan - Changed formatting of portrait view. Added JUnit testing for the wor
 
 Chris and Chris had a meeting for 1 hour to discuss next steps.
 
+Chris Dunmyer - (4/1/2016 1 hour) (4/2/2016 2 hours): Worked on making sure the New Game button and the 5 and 6 letter radio buttons were working appropriately.  Updated the testing the validate that the state of the app was maintained when switching orientations.
+
 Next due:
 Chris Yan:
 - Make sure it works in landscape (3.7 / 5/  tablet)
