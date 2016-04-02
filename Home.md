@@ -55,3 +55,4 @@ Chris Yan/Chris Dunmyer:
 - Clean up code. Validate all test pass (JUnit / Instrumentation) 
 - Copy log onto a Word doc
 - Make final commit
+- Add Will Lloyd as user to repository
