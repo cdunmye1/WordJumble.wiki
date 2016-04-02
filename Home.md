@@ -22,6 +22,10 @@ Chris and Chris had a meeting for 1 hour to discuss next steps.
 
 Chris Dunmyer - (4/1/2016 1 hour) (4/2/2016 2 hours): Worked on making sure the New Game button and the 5 and 6 letter radio buttons were working appropriately.  Updated the testing the validate that the state of the app was maintained when switching orientations.
 
+Chris and Chris met for about 30 minutes to discuss what was left on 4/2/2016.
+
+Chris Dunmyer - (4/2/2016) - Spent about 4 hours making sure that the state was saved when the orientation was changed.  Fixed all of the test methods up till this point.
+
 Next due:
 Chris Yan:
 - Make sure it works in landscape (3.7 / 5/  tablet)
