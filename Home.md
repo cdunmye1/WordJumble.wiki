@@ -43,3 +43,15 @@ State:
 - 5/6 radio button
 - New Game
 
+Log 3/30/2016
+Chris Dunmyer:
+Adding feature to save state for all the objects and native variables like buttons, radiobuttons, unjumbled word and jumbled word. Created some tests to validate landscape view saved state. Set the New Game button to generate a new word. Replaced Start Game button to New Game to generate a new word whose size is based on the radio button that was chosen.
+
+Chris Yan:
+Added additional getHint test in landscape and portrait view. Added test to validate readFromFile method was correctly reading text file. Added test to validate state was being saved in landscape view. Cleaned up some dead code and refactored readFromFile method.
+
+Next due:
+Chris Yan/Chris Dunmyer:
+- Clean up code. Validate all test pass (JUnit / Instrumentation) 
+- Copy log onto a Word doc
+- Make final commit
